@@ -61,6 +61,7 @@
 - KPI, антиметрики и стоимость ошибок.
 - Матрица прослеживаемости.
 
+Ссылка на MVP - https://bonel1to.github.io/Educational-Practice/#forecast
 
 ## Результат выполнения
 
